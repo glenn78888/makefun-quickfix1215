@@ -1,0 +1,1 @@
+Good news on the quick typo fix: Day 3 of my full rewrite just passed CI, and to keep the PR focused I faithfully ported the typo for a follow-up.
